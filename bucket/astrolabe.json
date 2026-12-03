@@ -15,7 +15,7 @@
     "bin": "astrolabe.exe",
     "checkver": {
         "github": "https://github.com/wojiushirencai/Astrolabe",
-        "regex": "/releases/tag/v?([\\d.]+)"
+        "regex": "v?([\\d.]+)"
     },
     "autoupdate": {
         "architecture": {
