@@ -10,8 +10,8 @@
         }
     },
     "extract_dir": ".",
-    "bin": "Verre.exe",
-    "shortcuts": [["Verre.exe", "Verre"]],
+    "bin": "verre-desktop.exe",
+    "shortcuts": [["verre-desktop.exe", "Verre"]],
     "checkver": {
         "github": "https://github.com/EveningStudy/verre"
     },
