@@ -1,37 +1,24 @@
 {
     "version": "0.6.1",
-    "description": "A lightweight native cross-platform GUI client that unifies local AI coding agent CLIs (Claude Code, Codex, etc.), built with Rust and Tauri 2",
+    "description": "A desktop client for Claude Code with remote/headless support (Tauri GUI)",
     "homepage": "https://github.com/EveningStudy/verre",
-    "license": {
-        "identifier": "MIT",
-        "url": "https://github.com/EveningStudy/verre/blob/main/LICENSE"
-    },
+    "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/EveningStudy/verre/releases/download/v0.6.1/Verre-0.6.1-windows-x64-setup.exe",
+            "url": "https://github.com/EveningStudy/verre/releases/download/v0.6.1/Verre-0.6.1-windows-x64-setup.exe#/dl.7z",
             "hash": "bb0c6176b9e9f696ca64b62b045e6160bf120ca98b232cf8548503241738ba37"
         }
     },
-    "installer": {
-        "file": "Verre-0.6.1-windows-x64-setup.exe",
-        "args": ["/S"],
-        "silent": true
-    },
-    "uninstaller": {
-        "file": "$dir\\Uninstall Verre.exe",
-        "args": ["/S"]
-    },
+    "extract_dir": ".",
     "bin": "Verre.exe",
-    "shortcuts": [
-        ["Verre.exe", "Verre"]
-    ],
+    "shortcuts": [["Verre.exe", "Verre"]],
     "checkver": {
         "github": "https://github.com/EveningStudy/verre"
     },
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://github.com/EveningStudy/verre/releases/download/v$version/Verre-$version-windows-x64-setup.exe"
+                "url": "https://github.com/EveningStudy/verre/releases/download/v$version/Verre-$version-windows-x64-setup.exe#/dl.7z"
             }
         }
     }
