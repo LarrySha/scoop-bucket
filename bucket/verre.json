@@ -1,0 +1,23 @@
+{
+    "version": "0.6.1",
+    "description": "A lightweight native cross-platform GUI client that unifies local AI coding agent CLIs (Claude Code, Codex, etc.), built with Rust and Tauri 2",
+    "homepage": "https://github.com/EveningStudy/verre",
+    "license": "MIT",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/EveningStudy/verre/releases/download/v0.6.1/Verre-0.6.1-windows-x64-setup.exe",
+            "hash": "sha256:bb0c6176b9e9f696ca64b62b045e6160bf120ca98b232cf8548503241738ba37",
+        }
+    },
+    "bin": "verre.exe",
+    "checkver": {
+        "github": "https://github.com/EveningStudy/verre"
+    },
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/EveningStudy/verre/releases/download/v$version/Verre-$version-windows-x64-setup.exe"
+            }
+        }
+    }
+}
