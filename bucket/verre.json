@@ -1,12 +1,12 @@
 {
-    "version": "0.7.9",
+    "version": "0.7.10",
     "description": "A desktop client for Claude Code with remote/headless support (Tauri GUI)",
     "homepage": "https://github.com/EveningStudy/verre",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/EveningStudy/verre/releases/download/v0.7.9/Verre-0.7.9-windows-x64-setup.exe#/dl.7z",
-            "hash": "1fdae32a4d7d71174d66def0a2999962c53f3184ed66b2259b9d40b5db2645ac"
+            "url": "https://github.com/EveningStudy/verre/releases/download/v0.7.10/Verre-0.7.10-windows-x64-setup.exe#/dl.7z",
+            "hash": "95c7f001a70ba663f08dbad6aecd239226ca1a9c35ff7b82abf1d674d713ae2c"
         }
     },
     "extract_dir": ".",
