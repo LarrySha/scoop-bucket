@@ -1,5 +1,5 @@
 {
-    "version": "0.19.0",
+    "version": "0.20.0",
     "description": "Local MCP server that gives Claude Code, Cursor and Codex fast code search, symbol lookup and reference navigation (single Rust binary, tree-sitter indexing + on-demand language servers).",
     "homepage": "https://github.com/wojiushirencai/Astrolabe",
     "license": {
@@ -8,8 +8,8 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://github.com/wojiushirencai/Astrolabe/releases/download/v0.19.0/astrolabe-0.19.0-x86_64-pc-windows-msvc.zip",
-            "hash": "e4cda9b8b3854a779649af14649ace5bb995f30ad319ddbf0fef8e16b590651b"
+            "url": "https://github.com/wojiushirencai/Astrolabe/releases/download/v0.20.0/astrolabe-0.20.0-x86_64-pc-windows-msvc.zip",
+            "hash": "5b078698da59ebfc64a68cc7f6e8d8b424351f891c68161561f7c5f3db580997"
         }
     },
     "bin": "astrolabe.exe",
